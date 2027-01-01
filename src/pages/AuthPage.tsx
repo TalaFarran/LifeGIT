@@ -58,7 +58,7 @@ export function AuthPage() {
         {/* Brand Hero */}
         <div className="flex flex-col items-center text-center">
           <img
-            src="/pwa-192x192.png"
+            src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
             alt={APP_CONFIG.name}
             className="h-16 w-16 rounded-2xl shadow-md"
           />
