@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { BottomNav } from './components/BottomNav'
 import { AuthProvider, useAuth } from './context/AuthContext'
 import { AuthPage } from './pages/AuthPage'
@@ -28,7 +28,11 @@ function AppRoutes() {
     return (
       <div className="flex min-h-screen items-center justify-center">
         <div className="flex flex-col items-center gap-3">
-          <img src="/pwa-192x192.png" alt="Life Git" className="h-12 w-12 animate-pulse rounded-2xl" />
+          <img
+            src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
+            alt="Life Git"
+            className="h-12 w-12 animate-pulse rounded-2xl"
+          />
           <p className="text-xs font-semibold text-slate-500">Loading Life Git...</p>
         </div>
       </div>
@@ -78,10 +82,10 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <AuthProvider>
         <AppRoutes />
       </AuthProvider>
-    </BrowserRouter>
+    </HashRouter>
   )
 }

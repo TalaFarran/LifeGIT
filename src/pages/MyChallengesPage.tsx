@@ -86,7 +86,7 @@ export function MyChallengesPage() {
         <header className="mb-4 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
             <img
-              src="/pwa-192x192.png"
+              src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
               alt={APP_CONFIG.name}
               className="h-9 w-9 rounded-xl shadow-xs"
             />

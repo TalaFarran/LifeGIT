@@ -112,7 +112,7 @@ export function ChallengeDetailPage() {
 
   const handleShareInvite = async () => {
     if (!detail) return
-    const url = `${window.location.origin}/join/${detail.challenge.invite_code}`
+    const url = `${window.location.origin}${import.meta.env.BASE_URL}#/join/${detail.challenge.invite_code}`
     const text = `Join my "${detail.challenge.title}" challenge on Life Git! Code: ${detail.challenge.invite_code}`
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {
